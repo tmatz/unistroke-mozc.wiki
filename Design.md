@@ -8,5 +8,15 @@ design memo.
     ![InputMethodLayout](Design/IMG_20130620_125619~01.jpg)
   * Charcode Mode Transition
     ![CharcodeModeTransition](Design/IMG_20130620_125626~01.jpg)
+    * single tap
+    * long press
+    * fling
+```Java
+interface GestureDetector.OnGestureListener {
+    boolean onSingleTapUp(MotionEvent e);
+    void onLongPress(MotionEvent e);
+    boolean onFling(MotionEvent e1, MotionEvent e2, float velocityX, float velocityY);
+}
+```
   * Mushroom
     ![Mushroom](Design/IMG_20130620_125634~01.jpg)
