@@ -8,9 +8,8 @@ design memo.
     ![InputMethodLayout](Design/IMG_20130620_125619~01.jpg)
   * Charcode Mode Transition
     ![CharcodeModeTransition](Design/IMG_20130620_125626~01.jpg)
-    * single tap
-    * long press
-    * fling
+    * GestureDetector  
+      http://developer.android.com/reference/android/view/GestureDetector.html
 ```Java
 interface GestureDetector.OnGestureListener {
     boolean onSingleTapUp(MotionEvent e);
@@ -18,5 +17,7 @@ interface GestureDetector.OnGestureListener {
     boolean onFling(MotionEvent e1, MotionEvent e2, float velocityX, float velocityY);
 }
 ```
+    * PopupWindow  
+      http://developer.android.com/reference/android/widget/PopupWindow.html
   * Mushroom
     ![Mushroom](Design/IMG_20130620_125634~01.jpg)
